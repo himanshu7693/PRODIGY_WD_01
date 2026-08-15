@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Modern, high-performance web development project featuring responsive navigation, scroll indicators, and interactive section animations.">
+  <title>Nexus | Modern Web Architecture & Design</title>
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- FIXED NAVIGATION BAR -->
+  <header class="navbar-header" id="navbar">
+    <div class="nav-container">
+      <!-- Brand Logo -->
+      <a href="#home" class="nav-logo" aria-label="Nexus Home">
+        <span class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">NEXUS<span class="logo-dot">.</span></span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-menu" id="navMenu" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#home" class="nav-link active">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#services" class="nav-link">Services</a>
+          </li>
+          <li class="nav-item">
+            <a href="#projects" class="nav-link">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+        <!-- Mobile Drawer CTA -->
+        <div class="mobile-cta-wrapper">
+          <a href="#contact" class="btn btn-primary nav-cta-mobile">Get In Touch</a>
+        </div>
+      </nav>
+
+      <!-- Right Header Actions & Mobile Toggle -->
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary nav-cta">Get In Touch</a>
+        
+        <!-- Mobile Hamburger Toggle -->
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+          <span class="hamburger-line line-1"></span>
+          <span class="hamburger-line line-2"></span>
+          <span class="hamburger-line line-3"></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu Backdrop Blur Overlay -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content">
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="home">
+      <div class="hero-background">
+        <div class="glow-sphere sphere-1"></div>
+        <div class="glow-sphere sphere-2"></div>
+        <div class="grid-overlay"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span>Next-Gen Web Architecture</span>
+          </div>
+          <h1 class="hero-title">
+            Crafting Digital Experiences <br>That <span class="gradient-text">Inspire & Scale</span>
+          </h1>
+          <p class="hero-subtitle">
+            An interactive frontend platform showcasing responsive navigation, precision micro-animations, glassmorphic aesthetics, and modern component architecture.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary btn-large">
+              <span>View Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#about" class="btn btn-secondary btn-large">
+              <span>Learn More</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Metrics Grid -->
+        <div class="hero-metrics reveal reveal-delay-2">
+          <div class="metric-card glass-card">
+            <h3 class="metric-number">99.9%</h3>
+            <p class="metric-label">Uptime & Reliability</p>
+          </div>
+          <div class="metric-card glass-card">
+            <h3 class="metric-number">150+</h3>
+            <p class="metric-label">Projects Completed</p>
+          </div>
+          <div class="metric-card glass-card">
+            <h3 class="metric-number">&lt; 100ms</h3>
+            <p class="metric-label">Lightning Response</p>
+          </div>
+          <div class="metric-card glass-card">
+            <h3 class="metric-number">10x</h3>
+            <p class="metric-label">Scalable Performance</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">ABOUT US</span>
+          <h2 class="section-title">Designed with Precision, Built for Impact</h2>
+          <p class="section-description">
+            We bridge the gap between creative visual artistry and robust technical execution.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-content reveal reveal-left">
+            <h3 class="about-heading">Empowering modern brands with cutting-edge web interfaces</h3>
+            <p class="about-text">
+              Our philosophy revolves around clean code, purposeful design systems, and seamless user interaction models. Every layout is crafted from the ground up to be responsive, accessible, and fast.
+            </p>
+            <p class="about-text">
+              By combining scroll-aware navigation state managers with hardware-accelerated CSS animations, we deliver intuitive user journeys across desktop, tablet, and mobile displays.
+            </p>
+            <div class="about-features">
+              <div class="feature-item">
+                <span class="feature-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </span>
+                <span>Responsive Fluid Layouts</span>
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </span>
+                <span>Glassmorphism & Micro-Interactions</span>
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </span>
+                <span>Zero Third-Party JS Overhead</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-cards-wrapper reveal reveal-right">
+            <div class="pillar-card glass-card">
+              <div class="pillar-number">01</div>
+              <h4 class="pillar-title">Performance Engineering</h4>
+              <p class="pillar-desc">Optimized DOM manipulation and IntersectionObservers ensure 60fps animations without scroll jank.</p>
+            </div>
+            <div class="pillar-card glass-card">
+              <div class="pillar-number">02</div>
+              <h4 class="pillar-title">Modern Design Tokens</h4>
+              <p class="pillar-desc">Harmonious color palettes, consistent typography scales, and subtle border highlights.</p>
+            </div>
+            <div class="pillar-card glass-card">
+              <div class="pillar-number">03</div>
+              <h4 class="pillar-title">Adaptive Responsiveness</h4>
+              <p class="pillar-desc">Seamless hamburger menu transitions and layout reflows engineered for all screen viewports.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">SERVICES</span>
+          <h2 class="section-title">Solutions Engineered for Scale</h2>
+          <p class="section-description">
+            Explore our specialized capabilities designed to deliver memorable digital web applications.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service Card 1 -->
+          <div class="service-card glass-card reveal">
+            <div class="service-icon-box">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3 class="service-title">Frontend Engineering</h3>
+            <p class="service-desc">
+              Building modular, accessible, and fast web interfaces using semantic HTML5, modern CSS grid/flexbox, and clean JavaScript.
+            </p>
+            <ul class="service-list">
+              <li>Semantic HTML5</li>
+              <li>CSS Custom Properties</li>
+              <li>Vanilla JS Controllers</li>
+            </ul>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="service-card glass-card reveal reveal-delay-1">
+            <div class="service-icon-box">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10H12V2z"/><path d="M12 12L2.1 12a10 10 0 0 0 9.9 9.9V12z"/></svg>
+            </div>
+            <h3 class="service-title">UI/UX Craftsmanship</h3>
+            <p class="service-desc">
+              Designing refined dark-theme visual interfaces with purposeful typography hierarchy, glass elements, and subtle micro-interactions.
+            </p>
+            <ul class="service-list">
+              <li>Design Systems</li>
+              <li>Interactive Prototyping</li>
+              <li>Micro-Animations</li>
+            </ul>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="service-card glass-card reveal reveal-delay-2">
+            <div class="service-icon-box">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3 class="service-title">Speed Optimization</h3>
+            <p class="service-desc">
+              Maximized Core Web Vitals, minimized layout shifts, fast render times, and smooth scroll frame rates.
+            </p>
+            <ul class="service-list">
+              <li>Intersection Observers</li>
+              <li>Asset Optimization</li>
+              <li>Hardware Acceleration</li>
+            </ul>
+          </div>
+
+          <!-- Service Card 4 -->
+          <div class="service-card glass-card reveal reveal-delay-3">
+            <div class="service-icon-box">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3 class="service-title">Responsive Systems</h3>
+            <p class="service-desc">
+              Flawless adaptation across mobile phones, tablets, and high-resolution desktop monitors with customized touch drawers.
+            </p>
+            <ul class="service-list">
+              <li>Mobile-First Layouts</li>
+              <li>Touch-Optimized Controls</li>
+              <li>Fluid Typography</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">PROJECTS</span>
+          <h2 class="section-title">Featured Work Showcase</h2>
+          <p class="section-description">
+            Explore recent projects engineered with attention to detail and modern web standards.
+          </p>
+        </div>
+
+        <!-- Project Filter Buttons -->
+        <div class="filter-wrapper reveal">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="webapp">Web Apps</button>
+          <button class="filter-btn" data-filter="uidesign">UI/UX Design</button>
+          <button class="filter-btn" data-filter="dashboard">Systems</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Project Card 1 -->
+          <article class="project-card glass-card reveal" data-category="webapp">
+            <div class="project-media">
+              <div class="project-preview-mockup mockup-1">
+                <div class="mockup-header">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                  <span class="mockup-title">horizon-analytics.app</span>
+                </div>
+                <div class="mockup-body">
+                  <div class="mockup-bar main"></div>
+                  <div class="mockup-flex">
+                    <div class="mockup-box"></div>
+                    <div class="mockup-box"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-overlay">
+                <a href="#projects" class="project-link-btn" aria-label="View Project Details">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-badge">Web App</span>
+                <span class="project-date">2026</span>
+              </div>
+              <h3 class="project-title">Horizon Cloud Dashboard</h3>
+              <p class="project-desc">A real-time telemetry management platform with dark glass interfaces and reactive data visualizations.</p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS Grid</span>
+                <span class="tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card glass-card reveal reveal-delay-1" data-category="uidesign">
+            <div class="project-media">
+              <div class="project-preview-mockup mockup-2">
+                <div class="mockup-header">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                  <span class="mockup-title">aura-design.system</span>
+                </div>
+                <div class="mockup-body">
+                  <div class="mockup-circle"></div>
+                  <div class="mockup-lines">
+                    <div class="mockup-line"></div>
+                    <div class="mockup-line short"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-overlay">
+                <a href="#projects" class="project-link-btn" aria-label="View Project Details">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-badge">UI/UX Design</span>
+                <span class="project-date">2026</span>
+              </div>
+              <h3 class="project-title">Aura Modern Design System</h3>
+              <p class="project-desc">Comprehensive visual tokens, component library, and responsive navigation patterns for web products.</p>
+              <div class="project-tags">
+                <span class="tag">Design System</span>
+                <span class="tag">Glassmorphism</span>
+                <span class="tag">UI Craft</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card glass-card reveal reveal-delay-2" data-category="dashboard">
+            <div class="project-media">
+              <div class="project-preview-mockup mockup-3">
+                <div class="mockup-header">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                  <span class="mockup-title">vortex-core.io</span>
+                </div>
+                <div class="mockup-body">
+                  <div class="mockup-chart">
+                    <div class="chart-bar h-40"></div>
+                    <div class="chart-bar h-80"></div>
+                    <div class="chart-bar h-60"></div>
+                    <div class="chart-bar h-100"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-overlay">
+                <a href="#projects" class="project-link-btn" aria-label="View Project Details">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-badge">Systems</span>
+                <span class="project-date">2026</span>
+              </div>
+              <h3 class="project-title">Vortex Performance Engine</h3>
+              <p class="project-desc">A lightweight monitoring app featuring instant smooth scrolling, active section tracking, and fast loads.</p>
+              <div class="project-tags">
+                <span class="tag">Vanilla JS</span>
+                <span class="tag">Web Standards</span>
+                <span class="tag">Animation</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">CONTACT</span>
+          <h2 class="section-title">Let's Build Something Great</h2>
+          <p class="section-description">
+            Have a project in mind or want to collaborate? Get in touch with us today.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="contact-info reveal reveal-left">
+            <h3 class="contact-info-title">Contact Information</h3>
+            <p class="contact-info-text">
+              Reach out through the form or connect via direct channels. We are always open to discussing new projects and engineering opportunities.
+            </p>
+
+            <div class="info-items">
+              <div class="info-item">
+                <div class="info-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <span class="info-label">Email Us</span>
+                  <a href="mailto:hello@nexusstudio.dev" class="info-value">hello@nexusstudio.dev</a>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <span class="info-label">Location</span>
+                  <span class="info-value">San Francisco & Remote Worldwide</span>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </div>
+                <div>
+                  <span class="info-label">Social Handles</span>
+                  <div class="social-links">
+                    <a href="#" class="social-link" aria-label="GitHub">GitHub</a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="#" class="social-link" aria-label="Twitter">Twitter</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrapper glass-card reveal reveal-right">
+            <form class="contact-form" id="contactForm">
+              <div class="form-group">
+                <label for="name" class="form-label">Your Name</label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Alex Morgan" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="alex@company.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject</label>
+                <input type="text" id="subject" name="subject" class="form-input" placeholder="Project Inquiry / Collaboration" required>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="message" class="form-input form-textarea" rows="4" placeholder="Tell us about your project requirements..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                <span>Send Message</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+              <div class="form-toast" id="formToast" role="alert"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">
+          <span class="logo-text">NEXUS<span class="logo-dot">.</span></span>
+        </a>
+        <p class="footer-tagline">Crafting modern, responsive web experiences with precision frontend engineering.</p>
+      </div>
+
+      <div class="footer-nav">
+        <h4 class="footer-title">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-legal">
+        <h4 class="footer-title">Project Details</h4>
+        <p>Built for Task 1 Web Development.</p>
+        <p>© 2026 Nexus Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Scroll back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
